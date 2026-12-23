@@ -1,4 +1,4 @@
-1.Problem 1: The International Travel Expense Management System
+Problem 1: The International Travel Expense Management System
 Difficulty: Intermediate
 
 Concepts: Method overloading, different numbers of parameters, return values and conditional statements.
@@ -200,7 +200,7 @@ Output:
 1200.00
 -----------------------------------------------------------------------------------------------------------------
 
-2.Problem 5: The Customized Computer Configuration System
+Problem 5: The Customized Computer Configuration System
 Difficulty: Intermediate to Advanced
 
 Concepts: Constructor overloading, copy constructors, independent objects and instance methods.
